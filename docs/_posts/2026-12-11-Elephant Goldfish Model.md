@@ -190,7 +190,8 @@ Pour l'outil, c'est par là plus d'infos:
 Je reviens en parler plus tard, peut-être. 
 
 # My 2 cents
-Lutter contre le désengagement auquel nous invitent les LLMs me parait très important. 
+Lutter contre le désengagement auquel nous invitent les LLMs est un sujet bien documenté et étudié. 
+Car ses effets sont certainement très dangereux, tant personnellement que professionnellement. 
 La méthode de David Rensin nous met sur des rails, mais à nous de rester vigilants. 
 Il reste possible de dérailler et de se contenter d'appuyer sur "entrée" à tout moment. 
 Et si la documentation produite est très utile pour les humains et les LLMs, il me parait aussi encore important d'avoir des tests lisibles et de qualité, comme le développe Adam Torhnill sur [son blog](https://adamtornhill.substack.com/). 
