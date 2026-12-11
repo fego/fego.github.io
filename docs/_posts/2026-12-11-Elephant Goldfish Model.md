@@ -193,7 +193,7 @@ Je reviens en parler plus tard, peut-être.
 Lutter contre le désengagement auquel nous invitent les LLMs me parait très important. 
 La méthode de David Rensin nous met sur des rails, mais à nous de rester vigilants. 
 Il reste possible de dérailler et de se contenter d'appuyer sur "entrée" à tout moment. 
-Et si la documentation produite me parait très importante, il me parait aussi encore important d'avoir des tests lisibles et de qualité, comme le développe Adam Torhnill sur [son blog](https://adamtornhill.substack.com/). 
+Et si la documentation produite est très utile pour les humains et les LLMs, il me parait aussi encore important d'avoir des tests lisibles et de qualité, comme le développe Adam Torhnill sur [son blog](https://adamtornhill.substack.com/). 
 Ce sont ces tests qui restent aujourd'hui la preuve la plus rapide à consulter pour être sûr que ce qui a été demandé dans le document de conception a été correctement implémenté. 
 Si on se base uniquement sur la lecture du document de conception, on prend un risque très élevé de livrer un comportement non souhaité. 
 Donc personnellement je lis toujours à minima les tests (que je rédige parfois complétement), et souvent aussi le code, selon le risque. 
