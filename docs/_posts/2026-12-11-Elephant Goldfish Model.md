@@ -48,7 +48,7 @@ On garde la vitesse proposée par l'IA, et sans perdre en qualité.
 Aussi, toutes les décisions qui sont prises normalement au moment de rédiger du code ne sont plus prises par des humains. 
 Pour lui il faut les remonter au moment du design. 
 Sinon, ce sont des décisions qui vont nous échapper. 
-Or on est responsable de ce qui est produit. 
+Or nous sommes responsables de ce qui est produit. 
 Ce qui nécessite que l'on comprenne ce qui est fait. 
 Que l'on soit capable de l'expliquer. 
 C'est ce que permettent les documents de conception. 
