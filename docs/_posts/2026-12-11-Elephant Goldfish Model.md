@@ -8,7 +8,6 @@ Voici mes notes sur l'article [Elephants, Goldfish and the New Golden Age of Sof
 J'ai découvert ce concept en assistant à une présentation d'antigravity faite par Google. 
 En creusant je suis tombé sur cet article qui en explique en partie le fond. 
 
-Il y a des différences avec ce qui a été mis à disposition dans l'extension. 
 Dans mes notes je partage ce qu'il présente dans l'article, moins ce que j'ai observé dans [l'implémentation](https://github.com/google/elephant-goldfish-model), que je suis en train d'évaluer. 
 
 # Intro 
