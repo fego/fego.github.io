@@ -169,7 +169,7 @@ On donne le document à une nouvelle session pour l'implémentation
 ### Step 9 
 La revue de code, volontairement méchante pour éviter la sycophantie. 
 
-## Quelques considérations diverses
+# Quelques considérations diverses
 Quand on a un énorme monolithe que fait-on pour démarrer ? 
 Pour lui il faut préparer le terrain avec des fichiers README qui documentent le code. 
 A faire uniquement la première fois. 
@@ -187,4 +187,22 @@ Pour l'outil, c'est par là plus d'infos:
 * https://egm.dev/
 * https://github.com/google/elephant-goldfish-model
 
-Je reviens en parler, peut-être. 
+Je reviens en parler plus tard, peut-être. 
+
+# My 2 cents
+Lutter contre le désengagement auquel nous invitent les LLMs me parait très important. 
+La méthode de David Rensin nous met sur des rails, mais à nous de rester vigilants. 
+Il reste possible de dérailler et de se contenter d'appuyer sur "entrée" à tout moment. 
+Et si la documentation produite me parait très importante, il me parait aussi encore important d'avoir des tests lisibles et de qualité, comme le développe Adam Torhnill sur [son blog](https://adamtornhill.substack.com/). 
+Ce sont ces tests qui restent aujourd'hui la preuve la plus rapide à consulter pour être sûr que ce qui a été demandé dans le document de conception a été correctement implémenté. 
+Si on se base uniquement sur la lecture du document de conception, on prend un risque très élevé de livrer un comportement non souhaité. 
+Donc personnellement je lis toujours à minima les tests (que je rédige parfois complétement), et souvent aussi le code, selon le risque. 
+
+David Rensin développe son point de vue à ce sujet dans [un autre article](https://drensin.medium.com/judgment-is-the-job-068bebf235a4) récemment publié dont je vous recommande la lecture. 
+Un extrait : 
+
+> 1. You are accountable for the output  
+> 2. In order to be accountable, you must be able to govern the process that creates the output. After all, how can you reasonably expect to be accountable for a process over which you have no control?  
+> 3. In order to govern a system you must have a pretty good understanding of how it works because to govern a system means, most importantly, being able to predict how it will behave. Do you have to understand it down to the atoms? No. But you do need to understand it well enough to be able to accept responsibility for it. (eg: driving a car)  
+> 4. The best way to understand a software system is to read the artifact the AI created for you (eg. the code, the doc, the spreadsheet, etc).  
+> 5. The best way to confirm your understanding is to explain it to someone else in plain language with no notes and to answer a few follow questions — also in plain language.
