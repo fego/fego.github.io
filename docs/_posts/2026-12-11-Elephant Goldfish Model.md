@@ -14,10 +14,10 @@ Dans mes notes je partage ce qu'il présente dans l'article, moins ce que j'ai o
 Pour présenter sa méthode il commence par un exemple d'usage typique d'un LLM avec l'achat d'une voiture sur internet via un ChatBot. 
 On a naturellement tendance à faire un prompt qui demande à l'IA de nous faire un rapport pendant X minutes en lui donnant assez peu d'éléments en entrée. 
 On l'utilise comme un chercheur et on ne va pas s'en servir comme un interrogateur. 
-Pour être efficace, il faut demander à l'IA, avec les inputs que l'on a déjà identifiés de notre côté, de creuser le besoin, le problème, de mieux le définir. 
+Pour être efficace, il faut demander à l'IA, avec les inputs que l'on a déjà identifiés de notre côté, de creuser le besoin, de mieux le définir. 
 Ce n'est pas l'IA qui cherche les éléments, elle nous interroge pour les découvrir. 
-L'IA nous oblige à rendre les choix explicites et exhaustifs. 
-Donc dans un premier temps on a une discussion avec le LLM qui nous questionne dans le but d'avoir une description approfondie du problème, du besoin. 
+L'IA nous oblige à rendre les choix explicites et exhaustifs.  
+Donc dans un premier temps on a une discussion avec le LLM qui nous questionne dans le but d'avoir une description approfondie du problème. 
 On peut finir avec 2/3 pages de description du problème à résoudre. 
 
 Le prompt avec lequel il illustre cela : 
@@ -41,8 +41,7 @@ Ni dans l'achat d'une voiture, ni dans le développement logiciel.
 
 A noter qu'avec l'IA, on développe beaucoup plus de choses. 
 On a beaucoup plus de production qu'avant, mais on a potentiellement aussi beaucoup plus d'erreurs générées aussi. 
-Donc, il faut un processus qui le prenne en compte. 
-C'est ce qu'il propose avec EGM. 
+EGM adresse ce problème. 
 On garde la vitesse proposée par l'IA, et sans perdre en qualité. 
 
 Aussi, toutes les décisions qui sont prises normalement au moment de rédiger du code ne sont plus prises par des humains. 
@@ -81,7 +80,7 @@ Les input sont selon les cas :
 * ou rien, si on démarre un nouveau projet :) 
 
 Pourquoi des fichiers texte et pas le code directement ? 
-Car on peut être plus synthétique. 
+Car c'est plus synthétique, optimal en token. 
 Les fichiers README agissent comme une carte compressée du code. 
 
 ### Step 2
