@@ -206,3 +206,11 @@ Un extrait :
 > 3. In order to govern a system you must have a pretty good understanding of how it works because to govern a system means, most importantly, being able to predict how it will behave. Do you have to understand it down to the atoms? No. But you do need to understand it well enough to be able to accept responsibility for it. (eg: driving a car)  
 > 4. The best way to understand a software system is to read the artifact the AI created for you (eg. the code, the doc, the spreadsheet, etc).  
 > 5. The best way to confirm your understanding is to explain it to someone else in plain language with no notes and to answer a few follow questions — also in plain language.
+
+Une question reste ouverte sur la granularité des fonctionnalités que l'on conçoit. 
+Si on fait des pas trop grands, on prend des risques. 
+On peut aller dans la mauvaise direction comme au temps du _waterfall_. 
+On a une complexité plus importante. 
+C'est donc une décision qui reste aussi à la charge de l'humain. 
+Décider de la taille de l'incrément. 
+En fonction du risque, de l'incertitude. 
