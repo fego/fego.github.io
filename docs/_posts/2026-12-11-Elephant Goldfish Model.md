@@ -210,7 +210,7 @@ Un extrait :
 Une question reste ouverte sur la granularité des fonctionnalités que l'on conçoit. 
 Si on fait des pas trop grands, on prend des risques. 
 On peut aller dans la mauvaise direction comme au temps du _waterfall_. 
-On a une complexité plus importante. 
+Et plus on va loin, plus on a une complexité importante. 
 C'est donc une décision qui reste aussi à la charge de l'humain. 
 Décider de la taille de l'incrément. 
-En fonction du risque, de l'incertitude. 
+En fonction de la réversibilité et de l'incertitude. 
